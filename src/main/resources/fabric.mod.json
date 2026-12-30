@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"healvisuals","version":"1.0.0","name":"HealVisuals","environment":"client",
+"entrypoints":{"client":["pulse.Pulse"]},
+"depends":{"minecraft":"1.21.5","fabricloader":">=0.16.0","fabric-api":"*","java":">=21"}}
